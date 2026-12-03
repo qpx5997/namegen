@@ -16,7 +16,7 @@ To use `randname()`, use the following syntax:
 ```
 namegen.randname(length, capitalize=True)
 ```
-Do note that these arguments are optional. If `length` is left out, `length` will be set to a random number between 3 and 7. The `capitalize` argument capitalizes the first letter if it is `True`.
+Do note that these arguments are optional. If `length` is left out, `length` will be set to a random number between 5 and 8. The `capitalize` argument capitalizes the first letter if it is `True`.
 
 The `randname()` function generates a completely random name. It returns a randomly generated sequence of consonants and vowels. Do note that the names produced by this function may be unpronounceable.
 
